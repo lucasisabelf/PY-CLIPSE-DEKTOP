@@ -115,14 +115,10 @@ def ipt(self):
     self.sera2 = '' #Entry(self.quintoContainer)]
 
     
-#Método verificar senha
+# TODO: implement real authentication; placeholder credentials removed
 def verificaSenha(self):
-    usuario = self.nome.get()
-    senha = self.senha.get()
-    if usuario == "usuariodevmedia" and senha == "dev":
-        self.mensagem["text"] = "Autenticado"
-    else:
-        self.mensagem["text"] = "Erro na autenticação"
+    # TODO: validate against a secure credential store (env var, hashed config, etc.)
+    self.mensagem["text"] = "Erro na autenticação"
 
 def config(self):
     caminho = self.caminho.get()

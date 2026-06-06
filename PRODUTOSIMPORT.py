@@ -1,6 +1,5 @@
 import serial
 import time
-from sklearn.utils import shuffle
 from random import randint
 
 

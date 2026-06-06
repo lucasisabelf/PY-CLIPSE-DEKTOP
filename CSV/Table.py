@@ -74,7 +74,8 @@ def listar():
       
 
 
-    def editarItem(cod):
+    def editarItem(cod, desc2, preco2, venda2, val2):
+        # TODO: wire UI inputs to these parameters before calling
         arquivoCsv = open('itensCSV.csv', 'r')
         arquivoModificado = open('itensmod.csv', 'w')
         for linha in arquivoCsv:
@@ -85,11 +86,11 @@ def listar():
                 arquivoModificado.write(f'{plu};{desc2};{preco2};{venda2};{val2}\n')
             else:
                 arquivoModificado.write(linha)
-           
+
         arquivoCsv.close()
         arquivoModificado.close()
-                
-    #editarItem(1)
+
+    #editarItem(1, desc2, preco2, venda2, val2)
 
 
     listaritens()
